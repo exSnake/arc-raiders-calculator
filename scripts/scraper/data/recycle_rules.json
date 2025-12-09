@@ -1,0 +1,3637 @@
+[
+  {
+    "item_slug": "adrenaline-shot",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "advanced-arc-powercell",
+    "outputs": [
+      {
+        "item_slug": "arc-powercell",
+        "item_name": "ARC Powercell Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "advanced-electrical-components",
+    "outputs": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "advanced-mechanical-components",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "agave",
+    "outputs": [
+      {
+        "item_slug": "assorted-seeds",
+        "item_name": "Assorted Seeds Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "alarm-clock",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "antiseptic",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "item_slug": "anvil-i",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "anvil-ii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "anvil-iii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "anvil-iv",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 5
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "anvil-splitter",
+    "outputs": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "aphelion-rifle",
+    "outputs": [
+      {
+        "item_slug": "complex-gun-parts",
+        "item_name": "Complex Gun Parts Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "apricot",
+    "outputs": [
+      {
+        "item_slug": "assorted-seeds",
+        "item_name": "Assorted Seeds Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "arc-alloy",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "arc-circuitry",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "arc-coolant",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 16
+      }
+    ]
+  },
+  {
+    "item_slug": "arc-flex-rubber",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 16
+      }
+    ]
+  },
+  {
+    "item_slug": "arc-motion-core",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "arc-performance-steel",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item_slug": "arc-synthetic-resin",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 14
+      }
+    ]
+  },
+  {
+    "item_slug": "arc-thermo-lining",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 16
+      }
+    ]
+  },
+  {
+    "item_slug": "bandage",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "barricade-kit",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "bastion-part",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "battery",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "bettina-ii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "bettina-iii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "bettina-iv",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "bicycle-pump",
+    "outputs": [
+      {
+        "item_slug": "canister",
+        "item_name": "Canister Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "item_slug": "binoculars",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "bison-driver",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "arc-motion-core",
+        "item_name": "ARC Motion Core Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "blaze-grenade",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "oil",
+        "item_name": "Oil Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "blue-light-stick",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "bobcat-ii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "light-gun-parts",
+        "item_name": "Light Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "bobcat-iii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "light-gun-parts",
+        "item_name": "Light Gun Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "bobcat-iv",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 5
+      },
+      {
+        "item_slug": "light-gun-parts",
+        "item_name": "Light Gun Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "bombardier-cell",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "broken-flashlight",
+    "outputs": [
+      {
+        "item_slug": "battery",
+        "item_name": "Battery Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "broken-handheld-radio",
+    "outputs": [
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "broken-riot-shield",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "item_slug": "broken-taser",
+    "outputs": [
+      {
+        "item_slug": "battery",
+        "item_name": "Battery Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "burletta-i",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "burletta-ii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "burletta-iiii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "burletta-iv",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "burned-arc-circuitry",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "camera-lens",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item_slug": "candle-holder",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item_slug": "canister",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "combat-mk-1",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "combat-mk-2",
+    "outputs": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "compensator-i",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "complex-gun-parts",
+    "outputs": [
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "coolant",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 5
+      },
+      {
+        "item_slug": "oil",
+        "item_name": "Oil Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "cooling-coil",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "cooling-fan",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 14
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "cracked-bioscanner",
+    "outputs": [
+      {
+        "item_slug": "battery",
+        "item_name": "Battery Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "crude-explosives",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "crumpled-plastic-bottle",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "damaged-arc-motion-core",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "damaged-arc-powercell",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "damaged-fireball-burner",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "damaged-heat-sink",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "damaged-rocketeer-part",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "damaged-tick-pod",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "damaged-wasp-driver",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "deadline",
+    "outputs": [
+      {
+        "item_slug": "explosive-compound",
+        "item_name": "Explosive Compound Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "defibrillator",
+    "outputs": [
+      {
+        "item_slug": "moss",
+        "item_name": "Moss Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "deflated-football",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 9
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 9
+      }
+    ]
+  },
+  {
+    "item_slug": "degraded-arc-rubber",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 11
+      }
+    ]
+  },
+  {
+    "item_slug": "diving-googles",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item_slug": "dog-collar",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 8
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "dried-out-arc-resin",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 9
+      }
+    ]
+  },
+  {
+    "item_slug": "duct-tape-recipe",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "durable-cloth",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "electrical-components",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "exodus-modules",
+    "outputs": [
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "expired-respirator",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item_slug": "explosive-compound",
+    "outputs": [
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "extended-barrel",
+    "outputs": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "extended-light-mag-i",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "extended-medium-mag-i",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "extended-shotgun-mag-i",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "extended-shotgun-mag-ii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "ferro-i",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "ferro-ii",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "ferro-iii",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "ferro-iv",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "fireball-burner",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "flow-controller",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "frequency-modulation-box",
+    "outputs": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "speaker-component",
+        "item_name": "Speaker Component Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "fried-motherboard",
+    "outputs": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "frying-pan",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item_slug": "garlic-press",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item_slug": "gas-grenade",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "gas-mine",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "great-muullein",
+    "outputs": [
+      {
+        "item_slug": "assorted-seeds",
+        "item_name": "Assorted Seeds Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "green-light-stick",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "hairpin-i",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "hairpin-ii",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "hairpin-iii",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "hairpin-iv",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "headphones",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 7
+      },
+      {
+        "item_slug": "speaker-component",
+        "item_name": "Speaker Component Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "heavy-fuze-grenade",
+    "outputs": [
+      {
+        "item_slug": "oil",
+        "item_name": "Oil Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "heavy-gun-parts",
+    "outputs": [
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "herbal-bandage",
+    "outputs": [
+      {
+        "item_slug": "assorted-seeds",
+        "item_name": "Assorted Seeds Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "hornet-driver",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "household-cleaner",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 11
+      }
+    ]
+  },
+  {
+    "item_slug": "hullcracker-i",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "hullcracker-ii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "hullcracker-iii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "hullcracker-iv",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "ice-cream-scooper",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 7
+      }
+    ]
+  },
+  {
+    "item_slug": "il-toro-i",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "il-toro-ii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "il-toro-iiii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "il-toro-iv",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 5
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "impure-arc-coolant",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item_slug": "industrial-battery",
+    "outputs": [
+      {
+        "item_slug": "battery",
+        "item_name": "Battery Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 7
+      }
+    ]
+  },
+  {
+    "item_slug": "industrial-charger",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 5
+      },
+      {
+        "item_slug": "voltage-converter",
+        "item_name": "Voltage Converter Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "industrial-magnet",
+    "outputs": [
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "ion-sputter",
+    "outputs": [
+      {
+        "item_slug": "exodus-modules",
+        "item_name": "Exodus Modules Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "voltage-converter",
+        "item_name": "Voltage Converter Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "kettle-i",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "kettle-ii",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "kettle-iii",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 12
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "kettle-iv",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "laboratory-reagents",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 16
+      },
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "lemon",
+    "outputs": [
+      {
+        "item_slug": "assorted-seeds",
+        "item_name": "Assorted Seeds Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "light-gun-parts",
+    "outputs": [
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "light-impact-grenade",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "light-shield",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "lil-smoke-grenade",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "looting-mk-1",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "looting-mk-3-survivor",
+    "outputs": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "lure-grenade",
+    "outputs": [
+      {
+        "item_slug": "speaker-component",
+        "item_name": "Speaker Component Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "magnet",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "magnetic-accelerator",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "arc-motion-core",
+        "item_name": "ARC Motion Core Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "magnetron",
+    "outputs": [
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "matriarch-reactor",
+    "outputs": [
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "power-rod",
+        "item_name": "Power Rod Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "mechanical-components",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "medium-gun-parts",
+    "outputs": [
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "medium-shield",
+    "outputs": [
+      {
+        "item_slug": "arc-circuitry",
+        "item_name": "ARC Circuitry Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "metal-brackets",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item_slug": "microscope",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "mini-centrifuge",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "canister",
+        "item_name": "Canister Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "mod-components",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "moss",
+    "outputs": [
+      {
+        "item_slug": "assorted-seeds",
+        "item_name": "Assorted Seeds Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "motor",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "oil",
+        "item_name": "Oil Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "muzzle-brake-i",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "muzzle-brake-ii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "noisemaker",
+    "outputs": [
+      {
+        "item_slug": "speaker-component",
+        "item_name": "Speaker Component Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "number-plate",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "oil",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "osprey-i",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "osprey-ii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "osprey-iii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "osprey-iv",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "photoelectric-cloak",
+    "outputs": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "speaker-component",
+        "item_name": "Speaker Component Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "polluted-air-filter",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "oil",
+        "item_name": "Oil Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "pop-trigger",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "portable-television",
+    "outputs": [
+      {
+        "item_slug": "battery",
+        "item_name": "Battery Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "power-bank",
+    "outputs": [
+      {
+        "item_slug": "battery",
+        "item_name": "Battery Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "power-cable",
+    "outputs": [
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "power-rod",
+    "outputs": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "arc-circuitry",
+        "item_name": "ARC Circuitry Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "prickly-pear",
+    "outputs": [
+      {
+        "item_slug": "assorted-seeds",
+        "item_name": "Assorted Seeds Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "processor",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "projector",
+    "outputs": [
+      {
+        "item_slug": "processor",
+        "item_name": "Processor Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "pulse-mine",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "queen-reactor",
+    "outputs": [
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "power-rod",
+        "item_name": "Power Rod Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "radio-relay",
+    "outputs": [
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "speaker-component",
+        "item_name": "Speaker Component Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "rattler-i",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item_slug": "rattler-ii",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item_slug": "rattler-iii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "rattler-iv",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "recorder",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "item_slug": "red-light-stick",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "remote-control",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 7
+      },
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "remote-raider-flare",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "renegade-i",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "renegade-ii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "renegade-iii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "renegade-iv",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "ripped-safety-vest",
+    "outputs": [
+      {
+        "item_slug": "durable-cloth",
+        "item_name": "Durable Cloth Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "rocketeer-part",
+    "outputs": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "rocket-thruster",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "synthesized-fuel",
+        "item_name": "Synthesized Fuel Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "roots",
+    "outputs": [
+      {
+        "item_slug": "assorted-seeds",
+        "item_name": "Assorted Seeds Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "rope",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "rotary-encoder",
+    "outputs": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "rubber-pad",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 18
+      }
+    ]
+  },
+  {
+    "item_slug": "ruined-accordion",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 18
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "ruined-baton",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "ruined-handcuffs",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item_slug": "ruined-parachute",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "item_slug": "ruined-riot-shield",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 10
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "ruined-tactical-vest",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 5
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "rusted-bolts",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item_slug": "rusted-gear",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "rusted-tools",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 8
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "rusty-arc-steel",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item_slug": "sample-cleaner",
+    "outputs": [
+      {
+        "item_slug": "assorted-seeds",
+        "item_name": "Assorted Seeds Ã",
+        "quantity": 14
+      },
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "seeker-grenade",
+    "outputs": [
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "sensors-recipe",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "sentinel-part",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "shield-recharger",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "shotgun-choke-i",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "shotgun-choke-ii",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "shotgun-choke-iii",
+    "outputs": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "shotgun-silencer",
+    "outputs": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "showstopper",
+    "outputs": [
+      {
+        "item_slug": "battery",
+        "item_name": "Battery Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "shrapnel-grenade",
+    "outputs": [
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "shredder-gyro",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "signal-amplifier",
+    "outputs": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "voltage-converter",
+        "item_name": "Voltage Converter Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "silencer-ii",
+    "outputs": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "silencer-iii",
+    "outputs": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "simple-gun-parts",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "smoke-grenade",
+    "outputs": [
+      {
+        "item_slug": "canister",
+        "item_name": "Canister Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "snap-blast-grenade",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "snap-hook",
+    "outputs": [
+      {
+        "item_slug": "power-rod",
+        "item_name": "Power Rod Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "rope",
+        "item_name": "Rope Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "snitch-scanner",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "speaker-component",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "spectrometer",
+    "outputs": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "spectrum-analyzer",
+    "outputs": [
+      {
+        "item_slug": "exodus-modules",
+        "item_name": "Exodus Modules Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "spotter-relay",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "spring-cushion",
+    "outputs": [
+      {
+        "item_slug": "durable-cloth",
+        "item_name": "Durable Cloth Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "stable-stock-i",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "stable-stock-ii",
+    "outputs": [
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "stable-stock-iii",
+    "outputs": [
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "spring",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "sterilized-bandage",
+    "outputs": [
+      {
+        "item_slug": "antiseptic",
+        "item_name": "Antiseptic Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "stitcher-i",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "stitcher-ii",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 6
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "stitcher-iii",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 12
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "stitcher-iv",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "surge-shield-recharger",
+    "outputs": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "surveyor-vault",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "synthesized-fuel",
+    "outputs": [
+      {
+        "item_slug": "oil",
+        "item_name": "Oil Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "syringe",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "tactical-mk-1",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "tagging-grenade",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "tattered-arc-lining",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item_slug": "tattered-clothes",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 11
+      }
+    ]
+  },
+  {
+    "item_slug": "telemetry-transceiver",
+    "outputs": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "tempest-i",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "tempest-ii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "tempest-iii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "thermostat",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 7
+      },
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "tick-pod",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "toaster",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 5
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "torch-ginger",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "torn-blanket",
+    "outputs": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric Ã",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item_slug": "torrente-ii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "torrente-iii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "torrente-iv",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "trailblazer-grenade",
+    "outputs": [
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "turbo-pump",
+    "outputs": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "oil",
+        "item_name": "Oil Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "unusable-weapon",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "venator-i",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "venator-iv",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "vertical-grip-i",
+    "outputs": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts Ã",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "item_slug": "vertical-grip-ii",
+    "outputs": [
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "vita-shot",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "syringe",
+        "item_name": "Syringe Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "voltage-converter",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "vulcano-i",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "vulcano-ii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item_slug": "vulcano-iii",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 3
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item_slug": "vulcano-iv",
+    "outputs": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts Ã",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "item_slug": "wasp-driver",
+    "outputs": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "water-pump",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 4
+      },
+      {
+        "item_slug": "oil",
+        "item_name": "Oil Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "wires-recipe",
+    "outputs": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts Ã",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item_slug": "wolfpack",
+    "outputs": [
+      {
+        "item_slug": "arc-motion-core",
+        "item_name": "ARC Motion Core Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "explosive-compound",
+        "item_name": "Explosive Compound Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "yellow-light-stick",
+    "outputs": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals Ã",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item_slug": "zipline",
+    "outputs": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts Ã",
+        "quantity": 1
+      },
+      {
+        "item_slug": "rope",
+        "item_name": "Rope Ã",
+        "quantity": 1
+      }
+    ]
+  }
+]

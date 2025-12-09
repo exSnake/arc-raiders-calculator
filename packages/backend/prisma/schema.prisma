@@ -1,0 +1,102 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Item {
+  id           String   @id @default(uuid())
+  name         String   @unique
+  description  String?
+  itemType     String   @map("item_type") // 'base_material', 'crafted', 'hybrid'
+  sellingPrice Float    @default(0) @map("selling_price")
+  isCraftable  Boolean  @default(false) @map("is_craftable")
+  isRecyclable Boolean  @default(false) @map("is_recyclable")
+  iconUrl      String?  @map("icon_url")
+  weight       Float?
+  stackSize    Int?     @map("stack_size")
+  rarity       String?  // 'common', 'uncommon', 'rare', 'epic', 'legendary'
+  tags         Json?    // Array of tags
+  properties   Json?    // Additional properties (Range, Use Time, etc.)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  recipesAsOutput      Recipe[]           @relation("RecipeOutput")
+  recipeIngredients    RecipeIngredient[]
+  recycleRulesAsInput  RecycleRule[]      @relation("RecycleInput")
+  recycleOutputs       RecycleOutput[]
+
+  @@index([itemType])
+  @@index([isCraftable])
+  @@index([isRecyclable])
+  @@map("items")
+}
+
+model Recipe {
+  id             String   @id @default(uuid())
+  outputItemId   String   @map("output_item_id")
+  outputQuantity Int      @default(1) @map("output_quantity")
+  workbenchType  String?  @map("workbench_type")
+  craftingTime   Int?     @map("crafting_time")
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  outputItem  Item               @relation("RecipeOutput", fields: [outputItemId], references: [id], onDelete: Cascade)
+  ingredients RecipeIngredient[]
+
+  @@unique([outputItemId])
+  @@index([outputItemId])
+  @@map("recipes")
+}
+
+model RecipeIngredient {
+  id               String @id @default(uuid())
+  recipeId         String @map("recipe_id")
+  inputItemId      String @map("input_item_id")
+  quantityRequired Int    @map("quantity_required")
+
+  // Relations
+  recipe    Recipe @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+  inputItem Item   @relation(fields: [inputItemId], references: [id], onDelete: Cascade)
+
+  @@unique([recipeId, inputItemId])
+  @@index([recipeId])
+  @@index([inputItemId])
+  @@map("recipe_ingredients")
+}
+
+model RecycleRule {
+  id                String   @id @default(uuid())
+  recyclableItemId  String   @map("recyclable_item_id")
+  createdAt         DateTime @default(now()) @map("created_at")
+  updatedAt         DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  recyclableItem Item            @relation("RecycleInput", fields: [recyclableItemId], references: [id], onDelete: Cascade)
+  outputs        RecycleOutput[]
+
+  @@unique([recyclableItemId])
+  @@index([recyclableItemId])
+  @@map("recycle_rules")
+}
+
+model RecycleOutput {
+  id            String @id @default(uuid())
+  recycleRuleId String @map("recycle_rule_id")
+  outputItemId  String @map("output_item_id")
+  quantity      Int
+
+  // Relations
+  recycleRule RecycleRule @relation(fields: [recycleRuleId], references: [id], onDelete: Cascade)
+  outputItem  Item        @relation(fields: [outputItemId], references: [id], onDelete: Cascade)
+
+  @@unique([recycleRuleId, outputItemId])
+  @@index([recycleRuleId])
+  @@index([outputItemId])
+  @@map("recycle_outputs")
+}

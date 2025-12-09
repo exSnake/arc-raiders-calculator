@@ -1,0 +1,3045 @@
+[
+  {
+    "output_item_slug": "adrenaline-shot",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "advanced-electrical-components",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires",
+        "quantity": 3
+      },
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "advanced-mechanical-components",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 2
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "agave-juice",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "agave",
+        "item_name": "Agave",
+        "quantity": 1
+      },
+      {
+        "item_slug": "empty-wine-bottle",
+        "item_name": "Empty Wine Bottle",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "angled-grip-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "angled-grip-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "antiseptic",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 10
+      },
+      {
+        "item_slug": "great-muullein",
+        "item_name": "Great Mullein",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "anvil-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 5
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "anvil-recipe",
+        "item_name": "Anvil Blueprint",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "anvil-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "anvil-i",
+        "item_name": "Anvil I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "anvil-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "anvil-ii",
+        "item_name": "Anvil II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 4
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "anvil-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 4
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 1
+      },
+      {
+        "item_slug": "anvil-iii",
+        "item_name": "Anvil III",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "aphelion-rifle",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator",
+        "quantity": 3
+      },
+      {
+        "item_slug": "complex-gun-parts",
+        "item_name": "Complex Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "matriarch-reactor",
+        "item_name": "Matriarch Reactor",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "arc-circuitry",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "output_item_slug": "arc-motion-core",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "output_item_slug": "arpeggio-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 6
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "arpeggio-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "arpeggio-i",
+        "item_name": "Arpeggio I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 14
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "arpeggio-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "arpeggio-ii",
+        "item_name": "Arpeggio II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 10
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "arpeggio-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      },
+      {
+        "item_slug": "arpeggio-iii",
+        "item_name": "Arpeggio III",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "bandage",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "output_item_slug": "barricade-kit",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 5
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "bettina-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "canister",
+        "item_name": "Canister",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "bettina-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "bettina-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "bettina-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "binoculars",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 8
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "blaze-grenade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "oil",
+        "item_name": "Oil",
+        "quantity": 2
+      },
+      {
+        "item_slug": "explosive-compound",
+        "item_name": "Explosive Compound",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "bobcat-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator",
+        "quantity": 1
+      },
+      {
+        "item_slug": "light-gun-parts",
+        "item_name": "Light Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "bobcat-i-recipe",
+        "item_name": "Bobcat Blueprint",
+        "quantity": 1
+      },
+      {
+        "item_slug": "exodus-modules",
+        "item_name": "Exodus Modules",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "bobcat-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "bobcat-i",
+        "item_name": "Bobcat I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "light-gun-parts",
+        "item_name": "Light Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "bobcat-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "light-gun-parts",
+        "item_name": "Light Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "bobcat-ii",
+        "item_name": "Bobcat II",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "bobcat-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "bobcat-iii",
+        "item_name": "Bobcat III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "light-gun-parts",
+        "item_name": "Light Gun Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "burletta-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "burltetta-recipe",
+        "item_name": "Burletta Blueprint",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "burletta-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "burletta-i",
+        "item_name": "Burletta I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "burletta-iiii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "burletta-ii",
+        "item_name": "Burletta II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "burletta-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "burletta-iiii",
+        "item_name": "Burletta III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 4
+      },
+      {
+        "item_slug": "light-gun-parts",
+        "item_name": "Light Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "combat-mk-1",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "combat-mk-2",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "combat-mk-3-aggressive",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "combat-mk3-flanking",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "compensator-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "compensator-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "complex-gun-parts",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "light-gun-parts",
+        "item_name": "Light Gun Parts",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "crude-explosives",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "deadline",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "explosive-compound",
+        "item_name": "Explosive Compound",
+        "quantity": 3
+      },
+      {
+        "item_slug": "arc-circuitry",
+        "item_name": "ARC Circuitry",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "defibrillator",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "moss",
+        "item_name": "Moss",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "door-blocker",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "durable-cloth",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "fabric",
+        "item_name": "Fabric",
+        "quantity": 14
+      }
+    ]
+  },
+  {
+    "output_item_slug": "electrical-components",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 8
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "energy-ammo",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-arc-powercell",
+        "item_name": "Advanced ARC Powercell",
+        "quantity": 1
+      },
+      {
+        "item_slug": "battery",
+        "item_name": "Battery",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "equalizer-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "queen-reactor",
+        "item_name": "Queen Reactor",
+        "quantity": 1
+      },
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator",
+        "quantity": 3
+      },
+      {
+        "item_slug": "complex-gun-parts",
+        "item_name": "Complex Gun Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "explosive-compound",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives",
+        "quantity": 2
+      },
+      {
+        "item_slug": "oil",
+        "item_name": "Oil",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "explosive-mine",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors",
+        "quantity": 1
+      },
+      {
+        "item_slug": "explosive-compound",
+        "item_name": "Explosive Compound",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "extended-light-mag-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "extended-light-mag-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "extended-light-mag-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "extended-medium-mag-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "extended-medium-mag-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "extended-medium-mag-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "extended-shotgun-mag-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "extended-shotgun-mag-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "extended-shotgun-mag-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "ferro-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 5
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "ferro-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "ferro-i",
+        "item_name": "Ferro I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 7
+      }
+    ]
+  },
+  {
+    "output_item_slug": "ferro-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "ferro-ii",
+        "item_name": "Ferro II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 9
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "ferro-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "ferro-iii",
+        "item_name": "Ferro III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "flame-spray",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "air-freshener",
+        "item_name": "Air Freshener",
+        "quantity": 1
+      },
+      {
+        "item_slug": "fireball-burner",
+        "item_name": "Fireball Burner",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "fruit-mix",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "lemon",
+        "item_name": "Lemon",
+        "quantity": 1
+      },
+      {
+        "item_slug": "apricot",
+        "item_name": "Apricot",
+        "quantity": 1
+      },
+      {
+        "item_slug": "prickly-pear",
+        "item_name": "Prickly Pear",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "gas-grenade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 4
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "hairpin-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 2
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "output_item_slug": "hairpin-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "hairpin-i",
+        "item_name": "Hairpin I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "output_item_slug": "hairpin-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "hairpin-ii",
+        "item_name": "Hairpin II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 9
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "hairpin-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "hairpin-iii",
+        "item_name": "Hairpin III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "heavy-ammo",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "heavy-fuze-grenade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "explosive-compound",
+        "item_name": "Explosive Compound",
+        "quantity": 1
+      },
+      {
+        "item_slug": "canister",
+        "item_name": "Canister",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "heavy-gun-parts",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 2
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "output_item_slug": "heavy-gun-parts-recipe",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "heavy-shield",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "power-rod",
+        "item_name": "Power Rod",
+        "quantity": 1
+      },
+      {
+        "item_slug": "voltage-converter",
+        "item_name": "Voltage Converter",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "herbal-bandage",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "durable-cloth",
+        "item_name": "Durable Cloth",
+        "quantity": 1
+      },
+      {
+        "item_slug": "great-muullein",
+        "item_name": "Great Mullein",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "hullcracker-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator",
+        "quantity": 1
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "exodus-modules",
+        "item_name": "Exodus Modules",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "hullcracker-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "hullcracker-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "hullcracker-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "il-toro-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 5
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "il-toro-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "il-toro-i",
+        "item_name": "Il Toro I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "il-toro-iiii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "il-toro-ii",
+        "item_name": "Il Toro II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 4
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "il-toro-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "il-toro-iiii",
+        "item_name": "Il Toro III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 4
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "jolt-mine",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "battery",
+        "item_name": "Battery",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "jupiter-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "queen-reactor",
+        "item_name": "Queen Reactor",
+        "quantity": 1
+      },
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator",
+        "quantity": 3
+      },
+      {
+        "item_slug": "complex-gun-parts",
+        "item_name": "Complex Gun Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "kettle-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 8
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "kettle-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "kettle-i",
+        "item_name": "Kettle I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 8
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "output_item_slug": "kettle-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "kettle-ii",
+        "item_name": "Kettle II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 10
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "kettle-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "kettle-iii",
+        "item_name": "Kettle III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "launcher-ammo",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "arc-motion-core",
+        "item_name": "ARC Motion Core",
+        "quantity": 1
+      },
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "light-ammo",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "light-gun-parts",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 2
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "output_item_slug": "light-impact-grenade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 2
+      },
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "light-shield",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "arc-alloy",
+        "item_name": "ARC Alloy",
+        "quantity": 2
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "lightweight-stock",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "lil-smoke-grenade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 5
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "looting-mk-1",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "looting-mk-2",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "looting-mk-3-cautious",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "lure-grenade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "speaker-component",
+        "item_name": "Speaker Component",
+        "quantity": 2
+      },
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "magnetic-accelerator",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "arc-motion-core",
+        "item_name": "ARC Motion Core",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "mechanical-components",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 7
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "medium-ammo",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "medium-shield",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "arc-circuitry",
+        "item_name": "ARC Circuitry",
+        "quantity": 1
+      },
+      {
+        "item_slug": "battery",
+        "item_name": "Battery",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "mod-components",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "muzzle-brake-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "osprey-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires",
+        "quantity": 7
+      }
+    ]
+  },
+  {
+    "output_item_slug": "osprey-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "osprey-i",
+        "item_name": "Osprey I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "osprey-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "osprey-ii",
+        "item_name": "Osprey II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "osprey-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "osprey-iii",
+        "item_name": "Osprey III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "padded-stock",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "output_item_slug": "photoelectric-cloak",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "speaker-component",
+        "item_name": "Speaker Component",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "power-rod",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "arc-circuitry",
+        "item_name": "ARC Circuitry",
+        "quantity": 2
+      },
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "raider-hatch-key",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "sensors-recipe",
+        "item_name": "Sensors",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "rattler-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 16
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "output_item_slug": "rattler-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "rattler-i",
+        "item_name": "Rattler I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 10
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "output_item_slug": "rattler-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "rattler-ii",
+        "item_name": "Rattler II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "rattler-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      },
+      {
+        "item_slug": "rattler-iii",
+        "item_name": "Rattler III",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "renegade-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "oil",
+        "item_name": "Oil",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "output_item_slug": "renegade-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "renegade-i",
+        "item_name": "Renegade I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "renegade-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "renegade-ii",
+        "item_name": "Renegade II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "renegade-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "renegade-iii",
+        "item_name": "Renegade III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "shield-recharger",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 5
+      },
+      {
+        "item_slug": "arc-powercell",
+        "item_name": "ARC Powercell",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "shotgun-ammo",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "shotgun-choke-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "shotgun-choke-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "shotgun-gun-parts",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "shotgun-silencer",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires",
+        "quantity": 9
+      }
+    ]
+  },
+  {
+    "output_item_slug": "showstopper",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "voltage-converter",
+        "item_name": "Voltage Converter",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "shrapnel-grenade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives",
+        "quantity": 1
+      },
+      {
+        "item_slug": "spring",
+        "item_name": "Steel Spring",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "silencer-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "wires-recipe",
+        "item_name": "Wires",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "smoke-grenade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "chemicals",
+        "item_name": "Chemicals",
+        "quantity": 14
+      },
+      {
+        "item_slug": "canister",
+        "item_name": "Canister",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "snap-blast-grenade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives",
+        "quantity": 2
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "snap-hook",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "rope",
+        "item_name": "Rope",
+        "quantity": 3
+      },
+      {
+        "item_slug": "power-rod",
+        "item_name": "Power Rod",
+        "quantity": 2
+      },
+      {
+        "item_slug": "exodus-modules",
+        "item_name": "Exodus Modules",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "stable-stock-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 7
+      },
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "stable-stock-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "stable-stock-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "sterilized-bandage",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "antiseptic",
+        "item_name": "Antiseptic",
+        "quantity": 1
+      },
+      {
+        "item_slug": "durable-cloth",
+        "item_name": "Durable Cloth",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "stitcher-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 8
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "stitcher-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "stitcher-i",
+        "item_name": "Stitcher I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 8
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "output_item_slug": "stitcher-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "stitcher-ii",
+        "item_name": "Stitcher II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "metal-parts",
+        "item_name": "Metal Parts",
+        "quantity": 10
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "stitcher-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "stitcher-iii",
+        "item_name": "Stitcher III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 3
+      },
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "surge-shield-recharger",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-arc-powercell",
+        "item_name": "Advanced ARC Powercell",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "tactical-mk-1",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "rubber-parts-recipe",
+        "item_name": "Rubber Parts",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "output_item_slug": "tactical-mk-2",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "electrical-components",
+        "item_name": "Electrical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "tactical-mk3-defensive",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "tactical-mk-3-healing",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-electrical-components",
+        "item_name": "Advanced Electrical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "tempest-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "exodus-modules",
+        "item_name": "Exodus Modules",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "tempest-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "tempest-i",
+        "item_name": "Tempest I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "tempest-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "tempest-ii",
+        "item_name": "Tempest II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "tempest-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "tempest-iii",
+        "item_name": "Tempest III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "torrente-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "torrente-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "torrente-i",
+        "item_name": "Torrente I",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "torrente-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "torrente-ii",
+        "item_name": "Torrente II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "torrente-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "torrente-iii",
+        "item_name": "Torrente III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "trigger-nade",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "crude-explosives",
+        "item_name": "Crude Explosives",
+        "quantity": 2
+      },
+      {
+        "item_slug": "processor",
+        "item_name": "Processor",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "unusable-weapon",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "simple-gun-parts",
+        "item_name": "Simple Gun Parts",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "output_item_slug": "venator-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "magnet",
+        "item_name": "Magnet",
+        "quantity": 5
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "venator-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      },
+      {
+        "item_slug": "venator-i",
+        "item_name": "Venator I",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "venator-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "venator-ii",
+        "item_name": "Venator II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "venator-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "venator-iii",
+        "item_name": "Venator III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "medium-gun-parts",
+        "item_name": "Medium Gun Parts",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "vertical-grip-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "plastic-parts",
+        "item_name": "Plastic Parts",
+        "quantity": 6
+      },
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "vertical-grip-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "mod-components",
+        "item_name": "Mod Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "duct-tape-recipe",
+        "item_name": "Duct Tape",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "output_item_slug": "vita-shot",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "antiseptic",
+        "item_name": "Antiseptic",
+        "quantity": 2
+      },
+      {
+        "item_slug": "syringe",
+        "item_name": "Syringe",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "vita-spray",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "antiseptic",
+        "item_name": "Antiseptic",
+        "quantity": 2
+      },
+      {
+        "item_slug": "canister",
+        "item_name": "Canister",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "output_item_slug": "vulcano-i",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "magnetic-accelerator",
+        "item_name": "Magnetic Accelerator",
+        "quantity": 1
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 3
+      },
+      {
+        "item_slug": "exodus-modules",
+        "item_name": "Exodus Modules",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "vulcano-ii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 1
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 2
+      },
+      {
+        "item_slug": "vulcano-i",
+        "item_name": "Vulcano I",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "vulcano-iii",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "vulcano-ii",
+        "item_name": "Vulcano II",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "output_item_slug": "vulcano-iv",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "vulcano-iii",
+        "item_name": "Vulcano III",
+        "quantity": 1
+      },
+      {
+        "item_slug": "advanced-mechanical-components",
+        "item_name": "Advanced Mechanical Components",
+        "quantity": 2
+      },
+      {
+        "item_slug": "heavy-gun-parts",
+        "item_name": "Heavy Gun Parts",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "output_item_slug": "wolfpack",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "explosive-compound",
+        "item_name": "Explosive Compound",
+        "quantity": 3
+      },
+      {
+        "item_slug": "arc-motion-core",
+        "item_name": "ARC Motion Core",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "output_item_slug": "zipline",
+    "output_quantity": 1,
+    "ingredients": [
+      {
+        "item_slug": "rope",
+        "item_name": "Rope",
+        "quantity": 1
+      },
+      {
+        "item_slug": "mechanical-components",
+        "item_name": "Mechanical Components",
+        "quantity": 1
+      }
+    ]
+  }
+]
